@@ -1,9 +1,9 @@
 <p align="center"><img src="docs/images/banner.webp" width="100%" alt="The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume"></p>
 <h1 align="center">Smooth</h1>
 <p align="center">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p>
-<p align="center"><a href="https://github.com/fursonek/smooth/releases/latest">Download</a> · <a href="https://discord.gg/ypYdthMUR6">Discord</a> · <a href="CHANGELOG.md">What is new</a></p>
+<p align="center"><a href="https://github.com/CoreForgeLabs/smooth/releases/latest">Download</a> · <a href="https://discord.gg/ypYdthMUR6">Discord</a> · <a href="CHANGELOG.md">What is new</a></p>
 
-> **🇷🇺 Русская версия Smooth.** Это неофициальный публичный форк [оригинального проекта fursonek/smooth](https://github.com/fursonek/smooth). Интерфейс полностью переведён на русский язык: панель, меню «Пуск», быстрые настройки, буфер обмена, календарь, уведомления и настройки. На русской Windows язык включается сам, а также выбирается вручную в настройках. Основа перевода — работа [@vladimirdeynichenko](https://github.com/vladimirdeynichenko) и участников [PR #206](https://github.com/fursonek/smooth/pull/206). Ссылки на релизы и Discord выше ведут к оригинальному проекту; готовый установщик этого форка появится отдельно.
+> **🇷🇺 Русская версия Smooth.** Это неофициальный публичный форк [оригинального проекта fursonek/smooth](https://github.com/fursonek/smooth). Интерфейс полностью переведён на русский язык: панель, меню «Пуск», быстрые настройки, буфер обмена, календарь, уведомления и настройки. На русской Windows язык включается сам, а также выбирается вручную в настройках. Основа перевода — работа [@vladimirdeynichenko](https://github.com/vladimirdeynichenko) и участников [PR #206](https://github.com/fursonek/smooth/pull/206). Готовые сборки форка — в [Releases](https://github.com/CoreForgeLabs/smooth/releases/latest); ссылка Discord по-прежнему ведёт в сообщество оригинального проекта.
 
 ![Dark theme: quick settings, home panel and Start above the bar](docs/images/dark.jpg)
 
@@ -103,7 +103,7 @@ Replacing a part of the system is only acceptable if it can never leave you with
 
 ## Getting it
 
-Download `smooth.exe` from the [latest release](https://github.com/fursonek/smooth/releases/latest). It is one file:
+Download `smooth.exe` from the [latest release](https://github.com/CoreForgeLabs/smooth/releases/latest). It is one file:
 
 ```
 smooth.exe --try        beside the Windows taskbar, no keys taken
@@ -147,7 +147,7 @@ else talks to the network only once you switch it on:
 
 | | |
 |---|---|
-| New versions | nothing about you or your computer, to [GitHub](https://github.com/fursonek/smooth/releases) |
+| New versions | nothing about you or your computer, to [GitHub](https://github.com/CoreForgeLabs/smooth/releases) |
 | Weather | what you type to find your town, then its coordinates, to [Open-Meteo](https://open-meteo.com) |
 | GitHub activity | your public contributions page, once you enter a user name |
 | Calendars | the `.ics` addresses you add |
